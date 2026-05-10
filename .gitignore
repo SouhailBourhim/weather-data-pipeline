@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+
+# Raw data dumps
+raw_weather.json
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
